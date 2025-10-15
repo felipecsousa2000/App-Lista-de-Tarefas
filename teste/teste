@@ -1,0 +1,310 @@
+// //atividade 01
+// // // Importa a biblioteca React, necessária para criar componentes
+// // import React from 'react';
+
+// // // Importa componentes básicos do React Native
+// // // View = container para organizar elementos
+// // // Text = componente para exibir textos na tela
+// // import { View, Text } from 'react-native';
+
+// // // Componente principal do app
+// // function App() {
+// //   return (
+// //     // View é como uma "caixa" que agrupa outros componentes
+// //     <View>
+// //       {/* Text exibe texto na tela */}
+// //       <Text>Olá mundo</Text>
+// //     </View>
+// //   );
+// // }
+
+// // // Exporta o componente App como padrão
+// // // O React Native vai renderizar esse componente ao iniciar o app
+// // export default App;
+
+
+// //modelo 02
+// // // Importa o React e a classe Component para criar componentes de classe
+// // import React, { Component } from 'react';
+
+// // // Importa componentes básicos do React Native
+// // import { View, Text } from 'react-native';
+
+// // // Define um componente de classe chamado App
+// // // Herda de Component, que é a base para componentes de classe
+// // class App extends Component {
+// //   // Todo componente de classe precisa ter um método render
+// //   // que retorna a interface do componente
+// //   render() {
+// //     return (
+// //       // View é o container que agrupa elementos
+// //       <View>
+// //         {/* Text exibe o texto "Olá mundo" na tela */}
+// //         <Text>Olá mundo</Text>
+// //       </View>
+// //     );
+// //   }
+// // }
+
+// // // Exporta o componente App como padrão
+// // export default App;
+
+
+
+// // //03
+
+// // // Importa o React e a classe Component para criar componentes de classe
+// // import React, { Component } from 'react';
+
+// // // Importa componentes básicos do React Native
+// // // View = container para agrupar elementos
+// // // Text = exibe texto
+// // // Image = exibe imagens
+// // import { View, Text, Image } from 'react-native';
+
+// // // Define um componente de classe chamado App
+// // class App extends Component {
+// //   // Todo componente de classe precisa do método render
+// //   // render() retorna a interface do componente
+// //   render() {
+// //     // Variável que será usada como "prop" para mostrar texto dinamicamente
+// //     let nome = 'Maria';
+
+// //     return (
+// //       // View é o container principal que agrupa os elementos
+// //       <View>
+// //         {/* Exibe um texto simples */}
+// //         <Text>Primeiro App</Text>
+
+// //         {/* Exibe um texto com estilo inline */}
+// //         <Text style={{
+// //           color: '#ff0000',    // Cor do texto vermelho
+// //           fontSize: 25,        // Tamanho da fonte
+// //           margin: 15           // Espaçamento em torno do texto
+// //         }}>
+// //           Programador
+// //         </Text>
+
+// //         {/* Exibe uma imagem */}
+// //         <Image
+// //           source={{
+// //             uri: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBMQ2EhMZWnDj-YepyPCLMmmL1BAak_QVrXDHMSAw&s'
+// //           }} // URL da imagem
+// //           style={{
+// //             width: 300,         // Largura da imagem
+// //             height: 500         // Altura da imagem
+// //           }}
+// //         />
+
+// //         {/* Exibe o valor da variável "nome" dinamicamente */}
+// //         <Text style={{ fontSize: 20 }}>
+// //           {nome}
+// //         </Text>
+// //       </View>
+// //     );
+// //   }
+// // }
+
+// // // Exporta o componente App como padrão
+// // export default App;
+
+
+
+
+
+
+
+
+
+// //atividade 00001
+// // function Perfil({ nome, profissao, imagem }) {
+// //   return (
+// //     <View style={{ marginBottom: 20 }}>
+// //       <Text style={{ fontSize: 20 }}>{nome}</Text>
+// //       <Text style={{ color: 'blue' }}>{profissao}</Text>
+// //       <Image source={{ uri: imagem }} style={{ width: 200, height: 200 }} />
+// //     </View>
+// //   );
+// // }
+
+// // export default function App() {
+// //   return (
+// //     <View>
+// //       <Perfil
+// //         nome="Maria"
+// //         profissao="Programadora"
+// //         imagem="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBMQ2EhMZWnDj-YepyPCLMmmL1BAak_QVrXDHMSAw&s"
+// //       />
+// //       <Perfil
+// //         nome="Lucas"
+// //         profissao="Designer"
+// //         imagem="https://example.com/imagem2.jpg"
+// //       />
+// //     </View>
+// //   );
+// // }
+
+
+// import React, { Component } from 'react';
+// import { View, Text, Image } from 'react-native';
+
+// class App extends Component {
+//   render() {
+//     return (
+//       <View style={{ marginTop: 30 }}>
+
+//         {/* Primeiro perfil */}
+//         <Perfil 
+//           nome="Maria" 
+//           profissao="Designer" 
+//           imagem="https://randomuser.me/api/portraits/women/1.jpg"
+//         />
+
+//         {/* Segundo perfil */}
+//         <Perfil 
+//           nome="João" 
+//           profissao="Desenvolvedor" 
+//           imagem="https://randomuser.me/api/portraits/men/2.jpg"
+//         />
+
+//         {/* Terceiro perfil */}
+//         <Perfil 
+//           nome="Ana" 
+//           profissao="Professora" 
+//           imagem="https://randomuser.me/api/portraits/women/3.jpg"
+//         />
+
+//       </View>
+//     );
+//   }
+// }
+
+// // Componente Perfil
+// class Perfil extends Component {
+//   render() {
+//     return (
+//       <View style={{ margin: 15, alignItems: 'center' }}>
+//         <Image 
+//           source={{ uri: this.props.imagem }} 
+//           style={{ width: 100, height: 100 }} 
+//         />
+//         <Text style={{ fontSize: 20, fontWeight: 'bold' }}>
+//           {this.props.nome}
+//         </Text>
+//         <Text>{this.props.profissao}</Text>
+//       </View>
+//     );
+//   }
+// }
+
+// export default App;
+
+
+// // import React, { Component } from 'react';
+// // import { View, Text, Button } from 'react-native'; 
+
+// // class App extends Component{
+
+// //   constructor(props){
+// //     super(props);
+// //     this.state = {
+// //       nome: ''
+// //     };
+
+// //     this.entrar = this.entrar.bind(this);
+// //   }
+
+// //   entrar(nome){
+// //     this.setState({
+// //       nome: nome
+// //     })
+// //   }
+
+// //   render(){
+// //     return(
+// //       <View style={{ marginTop: 20 }}>
+
+// //         <Button title="Entrar" onPress={ () =>  this.entrar('Algum texto')} />
+
+// //         <Text style={{fontSize: 23, color: 'red', textAlign: 'center'}}> 
+// //           {this.state.nome} 
+// //         </Text>
+// //       </View>
+// //     );
+// //   }
+// // }
+
+// // export default App;
+
+
+// // import React, {Component} from 'react';
+// // import {View, Text, Image} from 'react-native';
+
+// // class App extends Component{
+// //     render(){
+// //         let nome = 'Matheus';
+
+// //         return (
+// //             <View>
+// //                 <Text>Olá Mundo </Text>
+// //                 <Text>Meu Primeiro App</Text>
+// //                 <Text style={{color:'#FF0000', fontSize:25, margin:15}}>Sujeito Programador</Text>
+
+// //                 <Text style={{fontSize:30}}>{nome}</Text>
+
+// //                 <Jobs largura = {100} altura={200} nome1 = "Steve Jobs"/>
+// //             </View>
+// //         );
+// //     }
+// // }
+
+// // export default App;
+
+// // class Jobs extends Component{
+// //     render(){
+// //         let img = 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM0ebMZND3-MepyPCJmmJBAak_q9VRXHM5Aw&s'
+// //         return(
+// //             <View>
+// //                  <Image
+// //                 source={{uri:img}}
+// //                 style={{width: this.props.largura, height: this.props.altura}}
+// //             />
+// //             <Text>{this.props.nome1}</Text>
+// //             </View>
+           
+// //         )
+// //     }
+// // }
+
+
+
+// // class App extends Component{
+
+// //     render(){
+// //         return(
+// //       //grupo de estilos
+// //     <View style={styles.area}>
+// //       <Text style={styles.textoPrinciapl}>Eu sou o texto 1</Text>
+// //       <Text style={styles.alinhaTexto}>Eu sou o texto 2</Text>
+// //       <Text>Eu sou o texto 3</Text>
+// //       <Text style={styles.textoPrinciapl}>Eu sou o texto 4</Text>
+// //     </View>
+// //      );
+// //     }
+// // }
+
+// // const styles = StyleSheet.create({
+// //     area:{
+// //         marginTop:40
+// //     },
+
+// //     textoPrinciapl:{
+// //         fontSize:25,
+// //         color:'#FF0000'
+// //     },
+
+// //     alinhaTexto:{
+// //         textAlign:'center'
+// //     }
+// // });
+// // export default App;

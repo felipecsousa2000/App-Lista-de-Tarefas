@@ -1,0 +1,97 @@
+//GRUPOS DE ESTILOS ATIVIDADE
+
+// import React, { Component } from 'react';
+// import { View, Text, StyleSheet } from 'react-native';
+
+// class App extends Component {
+//   render() {
+//     return (
+//       <View style={styles.area}>
+//         <Text style={styles.tarefa1}>Instalar o Node.js</Text>
+//         <Text style={styles.tarefa2}>Configurar o Android Studio</Text>
+//         <Text style={styles.tarefa3}>Criar o primeiro projeto em React Native</Text>
+//       </View>
+//     );
+//   }
+// }
+
+// const styles = StyleSheet.create({
+//   area: {
+//     marginTop: 50,
+//   },
+
+//   tarefa1: {
+//     fontSize: 28,
+//     color: 'blue',
+//   },
+
+//   tarefa2: {
+//     textAlign: 'center',
+//     fontSize: 20,
+//   },
+
+//   tarefa3: {
+//     color: 'green',
+//     fontSize: 24,
+//   },
+// });
+
+// export default App;
+
+
+
+//atividade tamanhos dinâmicos e fixos
+
+// import React, { Component } from 'react';
+// import { View } from 'react-native';
+
+// class App extends Component {
+//   render() {
+//     return (
+//       <View style={{ flex: 1, backgroundColor: "#eee" }}>
+        
+//         {/* Cabeçalho fixo */}
+//         <View style={{ height: 80, backgroundColor: 'blue' }} />
+        
+//         {/* Corpo dinâmico */}
+//         <View style={{ flex: 1, backgroundColor: 'green' }} />
+        
+//         {/* Rodapé fixo */}
+//         <View style={{ height: 60, backgroundColor: 'gray' }} />
+      
+//       </View>
+//     );
+//   }
+// }
+
+// export default App;
+
+
+
+//atividade de flexbox e alinhamentos 
+// import React, { Component } from 'react';
+// import { View } from 'react-native';
+
+// class App extends Component {
+//   render() {
+//     return (
+//       <View style={{
+//         flex: 1,
+//         flexDirection: "row",
+//         justifyContent: 'space-between',
+//         alignItems: 'flex-end',
+//         backgroundColor: '#ddd'
+//       }}>
+        
+//         <View style={{ width: 60, height: 60, backgroundColor: 'blue' }} /> 
+//         <View style={{ width: 60, height: 60, backgroundColor: 'green' }} /> 
+//         <View style={{ width: 60, height: 60, backgroundColor: 'red' }} /> 
+//         <View style={{ width: 60, height: 60, backgroundColor: 'yellow' }} /> 
+
+//       </View>
+//     );
+//   }
+// }
+
+// export default App;
+
